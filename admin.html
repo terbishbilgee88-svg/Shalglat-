@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-panel">
+
+<h2>📘 Бодлого Нэмэх</h2>
+
+<input id="examTitle" placeholder="Шалгалтын нэр">
+
+<div id="questionArea"></div>
+
+<button onclick="addQuestion()">Асуулт нэмэх</button>
+<button onclick="saveExam()">Шалгалт хадгалах</button>
+
+<hr>
+
+<h2>📚 Бүх шалгалтууд</h2>
+<div id="examList"></div>
+
+</div>
+<hr>
+<h2>📊 Сурагчдын үр дүн</h2>
+<div id="resultList"></div>
+
+
+<script src="storage.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

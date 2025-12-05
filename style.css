@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Segoe UI, sans-serif;
+    background: #e6f1ff;
+}
+
+.login-box, .admin-panel, .student-panel, .exam-box {
+    width: 90%;
+    max-width: 600px;
+    background: white;
+    padding: 25px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0078ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0055cc;
+}
+
+.question-block {
+    background: #f1f6ff;
+    border-left: 4px solid #0078ff;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+}
+        .score-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+.score-table th, .score-table td {
+    padding: 8px;
+    text-align: left;
+}
+.score-table tr:nth-child(even) {
+    background: #f3f3f3;
+}
+.score-table th {
+    background: #2d6cdf;
+    color: white;
+}
